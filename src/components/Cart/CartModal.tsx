@@ -78,12 +78,13 @@ export function CartModal() {
                       : undefined
 
                   let image = firstGalleryImage || metaImage
-                  let price = product.priceInUSD
+                  let price = (product.pricePerDay as number) || 0
 
                   const isVariant = Boolean(variant) && typeof variant === 'object'
 
                   if (isVariant) {
-                    price = variant?.priceInUSD
+                    // Variants not used for marquees, but keeping for compatibility
+                    price = (variant?.priceInUSD as number) || price
 
                     const imageVariant = product.gallery?.find((item) => {
                       if (!item.variantOption) return false

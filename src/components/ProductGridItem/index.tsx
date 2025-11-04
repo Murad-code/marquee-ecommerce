@@ -11,9 +11,9 @@ type Props = {
 }
 
 export const ProductGridItem: React.FC<Props> = ({ product }) => {
-  const { gallery, priceInUSD, title } = product
+  const { gallery, title } = product
 
-  let price = priceInUSD
+  let price = (product.pricePerDay as number) || 0
 
   const variants = product.variants?.docs
 
@@ -25,6 +25,7 @@ export const ProductGridItem: React.FC<Props> = ({ product }) => {
       variant?.priceInUSD &&
       typeof variant.priceInUSD === 'number'
     ) {
+      // Variants not used for marquees, but keeping for compatibility
       price = variant.priceInUSD
     }
   }

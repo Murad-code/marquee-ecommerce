@@ -2,17 +2,18 @@ import type { Media, Product, ThreeItemGridBlock as ThreeItemGridBlockProps } fr
 
 import { GridTileImage } from '@/components/Grid/tile'
 import Link from 'next/link'
-import React from 'react'
 import type { DefaultDocumentIDType } from 'payload'
+import React from 'react'
 
 type Props = { item: Product; priority?: boolean; size: 'full' | 'half' }
 
 export const ThreeItemGridItem: React.FC<Props> = ({ item, size }) => {
-  let price = item.priceInUSD
+  let price = (item.pricePerDay as number) || 0
 
   if (item.enableVariants && item.variants?.docs?.length) {
     const variant = item.variants.docs[0]
 
+    // Variants not used for marquees, but keeping for compatibility
     if (variant && typeof variant === 'object' && variant.priceInUSD) {
       price = variant.priceInUSD
     }
