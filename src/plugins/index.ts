@@ -10,6 +10,8 @@ import { stripeAdapter } from '@payloadcms/plugin-ecommerce/payments/stripe'
 import { Page, Product } from '@/payload-types'
 import { getServerSideURL } from '@/utilities/getURL'
 import { ProductsCollection } from '@/collections/Products'
+import { MarqueesCollection } from '@/collections/Marquees'
+import { OrdersCollection } from '@/collections/Orders'
 import { adminOrCustomerOwner } from '@/access/adminOrCustomerOwner'
 import { adminOrPublishedStatus } from '@/access/adminOrPublishedStatus'
 import { adminOnly } from '@/access/adminOnly'
@@ -17,7 +19,7 @@ import { adminOnlyFieldAccess } from '@/access/adminOnlyFieldAccess'
 import { customerOnlyFieldAccess } from '@/access/customerOnlyFieldAccess'
 
 const generateTitle: GenerateTitle<Product | Page> = ({ doc }) => {
-  return doc?.title ? `${doc.title} | Payload Ecommerce Template` : 'Payload Ecommerce Template'
+  return doc?.title ? `${doc.title} | Herts Marquee` : 'Herts Marquee - Elevating Events'
 }
 
 const generateURL: GenerateURL<Product | Page> = ({ doc }) => {
@@ -86,7 +88,8 @@ export const plugins: Plugin[] = [
       ],
     },
     products: {
-      productsCollectionOverride: ProductsCollection,
+      productsCollectionOverride: MarqueesCollection, // Use Marquees override
     },
+    // Note: Orders customization will be done through hooks if plugin doesn't support override
   }),
 ]
