@@ -42,10 +42,16 @@ function SortFilterItem({ item }: { item: SortFilterItemType }) {
   const searchParams = useSearchParams()
   const active = searchParams.get('sort') === item.slug
   const q = searchParams.get('q')
+  const from = searchParams.get('from')
+  const to = searchParams.get('to')
+  const category = searchParams.get('category')
   const href = createUrl(
     pathname,
     new URLSearchParams({
       ...(q && { q }),
+      ...(from && { from }),
+      ...(to && { to }),
+      ...(category && { category }),
       ...(item.slug && item.slug.length && { sort: item.slug }),
     }),
   )
