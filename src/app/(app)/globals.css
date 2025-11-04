@@ -35,73 +35,201 @@
 }
 
 :root {
-  --background: hsl(0 0% 100%);
-  --foreground: hsl(222.2 84% 4.9%);
+  /* Legacy Payload CMS variables - kept for compatibility */
+  --background: hsl(0, 0%, 99%);
+  --foreground: hsl(222.2, 84%, 4.9%);
 
-  --card: hsl(240 5% 96%);
-  --card-foreground: hsl(222.2 84% 4.9%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(222.2, 84%, 4.9%);
 
-  --popover: hsl(0 0% 100%);
-  --popover-foreground: hsl(222.2 84% 4.9%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(222.2, 84%, 4.9%);
 
-  --primary: hsl(222.2 47.4% 11.2%);
-  --primary-foreground: hsl(210 40% 98%);
+  --primary: hsl(15, 65%, 55%);
+  --primary-foreground: hsl(0, 0%, 100%);
 
-  --secondary: hsl(210 40% 96.1%);
-  --secondary-foreground: hsl(222.2 47.4% 11.2%);
+  --secondary: hsl(210, 40%, 96.1%);
+  --secondary-foreground: hsl(222.2, 47.4%, 11.2%);
 
-  --muted: hsl(210 40% 96.1%);
-  --muted-foreground: hsl(215.4 16.3% 46.9%);
+  --muted: hsl(210, 40%, 96.1%);
+  --muted-foreground: hsl(215.4, 16.3%, 46.9%);
 
-  --accent: hsl(210 40% 96.1%);
-  --accent-foreground: hsl(222.2 47.4% 11.2%);
+  --accent: hsl(15, 65%, 55%);
+  --accent-foreground: hsl(0, 0%, 100%);
 
-  --destructive: hsl(0 84.2% 60.2%);
-  --destructive-foreground: hsl(210 40% 98%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(210, 40%, 98%);
 
-  --border: hsl(240 6% 90%);
-  --input: hsl(214.3 31.8% 91.4%);
-  --ring: hsl(222.2 84% 4.9%);
+  --border: hsl(0, 0%, 88%);
+  --input: hsl(214.3, 31.8%, 91.4%);
+  --ring: hsl(222.2, 84%, 4.9%);
 
-  --radius: hsl(0.2rem);
+  --radius: 0.2rem;
 
-  --success: hsl(196 52% 74%);
-  --warning: hsl(34 89% 85%);
+  --success: hsl(85, 25%, 55%);
+  --warning: hsl(43, 96%, 56%);
   --error: hsl(10, 93%, 70%);
+
+  /* Brand colors - from theme config */
+  --brand-primary: hsl(15, 65%, 55%);
+  --brand-primary-light: hsl(15, 65%, 65%);
+  --brand-primary-dark: hsl(15, 65%, 45%);
+  --brand-primary-foreground: hsl(0, 0%, 100%);
+
+  --brand-secondary: hsl(85, 25%, 55%);
+  --brand-secondary-light: hsl(85, 25%, 65%);
+  --brand-secondary-dark: hsl(85, 25%, 45%);
+  --brand-secondary-foreground: hsl(0, 0%, 100%);
+
+  --brand-accent: hsl(15, 65%, 55%);
+  --brand-accent-light: hsl(15, 65%, 65%);
+  --brand-accent-dark: hsl(15, 65%, 45%);
+  --brand-accent-foreground: hsl(0, 0%, 100%);
+
+  /* Semantic colors */
+  --semantic-success: hsl(85, 25%, 55%);
+  --semantic-success-light: hsl(85, 25%, 95%);
+  --semantic-success-foreground: hsl(85, 25%, 25%);
+
+  --semantic-warning: hsl(43, 96%, 56%);
+  --semantic-warning-light: hsl(43, 96%, 95%);
+  --semantic-warning-foreground: hsl(43, 96%, 25%);
+
+  --semantic-error: hsl(0, 84%, 60%);
+  --semantic-error-light: hsl(0, 84%, 95%);
+  --semantic-error-foreground: hsl(0, 84%, 25%);
+
+  --semantic-info: hsl(15, 65%, 55%);
+  --semantic-info-light: hsl(15, 65%, 95%);
+  --semantic-info-foreground: hsl(15, 65%, 25%);
+
+  /* Neutral colors */
+  --neutral-50: hsl(0, 0%, 98%);
+  --neutral-100: hsl(0, 0%, 96%);
+  --neutral-200: hsl(0, 0%, 93%);
+  --neutral-300: hsl(0, 0%, 88%);
+  --neutral-400: hsl(0, 0%, 74%);
+  --neutral-500: hsl(0, 0%, 62%);
+  --neutral-600: hsl(0, 0%, 45%);
+  --neutral-700: hsl(0, 0%, 35%);
+  --neutral-800: hsl(0, 0%, 23%);
+  --neutral-900: hsl(0, 0%, 9%);
+  --neutral-950: hsl(0, 0%, 4%);
+
+  /* Background colors */
+  --background-secondary: hsl(35, 55%, 95%);
+  --background-muted: hsl(35, 50%, 92%);
+  --background-card: hsl(0, 0%, 100%);
+  --background-header: hsl(35, 45%, 92%);
+  --background-footer: hsl(35, 45%, 92%);
+
+  /* Text colors */
+  --text: hsl(0, 0%, 9%);
+  --text-secondary: hsl(0, 0%, 45%);
+  --text-muted: hsl(0, 0%, 62%);
+  --text-inverse: hsl(0, 0%, 100%);
+
+  /* Border colors */
+  --border-light: hsl(0, 0%, 93%);
+  --border-dark: hsl(0, 0%, 74%);
 }
 
 [data-theme='dark'] {
-  --background: hsla(0, 0%, 4%);
-  --foreground: hsl(210 40% 98%);
+  /* Legacy Payload CMS variables - kept for compatibility */
+  --background: hsl(38, 15%, 12%);
+  --foreground: hsl(210, 40%, 98%);
 
-  --card: hsl(0, 0%, 8%);
-  --card-foreground: hsl(210 40% 98%);
+  --card: hsl(38, 15%, 15%);
+  --card-foreground: hsl(210, 40%, 98%);
 
-  --popover: hsl(222.2 84% 4.9%);
-  --popover-foreground: hsl(210 40% 98%);
+  --popover: hsl(38, 15%, 12%);
+  --popover-foreground: hsl(210, 40%, 98%);
 
-  --primary: hsl(210 40% 98%);
-  --primary-foreground: hsl(0, 0%, 6%);
+  --primary: hsl(15, 65%, 60%);
+  --primary-foreground: hsl(0, 0%, 4%);
 
-  --secondary: hsl(217.2 32.6% 17.5%);
-  --secondary-foreground: hsl(210 40% 98%);
+  --secondary: hsl(217.2, 32.6%, 17.5%);
+  --secondary-foreground: hsl(210, 40%, 98%);
 
-  --muted: hsl(217.2 32.6% 17.5%);
-  --muted-foreground: hsl(215 20.2% 65.1%);
+  --muted: hsl(217.2, 32.6%, 17.5%);
+  --muted-foreground: hsl(215, 20.2%, 65.1%);
 
-  --accent: hsla(197, 100%, 58%);
-  --accent-foreground: hsl(210 40% 98%);
+  --accent: hsl(15, 65%, 60%);
+  --accent-foreground: hsl(0, 0%, 4%);
 
-  --destructive: hsl(0 62.8% 30.6%);
-  --destructive-foreground: hsl(210 40% 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(210, 40%, 98%);
 
-  --border: hsla(0, 0%, 100%, 0.1);
-  --input: hsla(0, 0%, 100%, 0.1);
-  --ring: hsl(212.7 26.8% 83.9%);
+  --border: hsl(0, 0%, 20%);
+  --input: hsl(0, 0%, 20%);
+  --ring: hsl(212.7, 26.8%, 83.9%);
 
-  --success: hsl(196 100% 14%);
-  --warning: hsl(34 51% 25%);
-  --error: hsl(10 39% 43%);
+  --success: hsl(85, 25%, 60%);
+  --warning: hsl(43, 96%, 60%);
+  --error: hsl(10, 39%, 43%);
+
+  /* Brand colors - dark mode */
+  --brand-primary: hsl(15, 65%, 60%);
+  --brand-primary-light: hsl(15, 65%, 70%);
+  --brand-primary-dark: hsl(15, 65%, 50%);
+  --brand-primary-foreground: hsl(0, 0%, 4%);
+
+  --brand-secondary: hsl(85, 25%, 60%);
+  --brand-secondary-light: hsl(85, 25%, 70%);
+  --brand-secondary-dark: hsl(85, 25%, 50%);
+  --brand-secondary-foreground: hsl(0, 0%, 4%);
+
+  --brand-accent: hsl(15, 65%, 60%);
+  --brand-accent-light: hsl(15, 65%, 70%);
+  --brand-accent-dark: hsl(15, 65%, 50%);
+  --brand-accent-foreground: hsl(0, 0%, 4%);
+
+  /* Semantic colors - dark mode */
+  --semantic-success: hsl(85, 25%, 60%);
+  --semantic-success-light: hsl(85, 25%, 20%);
+  --semantic-success-foreground: hsl(85, 25%, 80%);
+
+  --semantic-warning: hsl(43, 96%, 60%);
+  --semantic-warning-light: hsl(43, 96%, 20%);
+  --semantic-warning-foreground: hsl(43, 96%, 80%);
+
+  --semantic-error: hsl(0, 84%, 65%);
+  --semantic-error-light: hsl(0, 84%, 20%);
+  --semantic-error-foreground: hsl(0, 84%, 80%);
+
+  --semantic-info: hsl(15, 65%, 60%);
+  --semantic-info-light: hsl(15, 65%, 20%);
+  --semantic-info-foreground: hsl(15, 65%, 80%);
+
+  /* Neutral colors - dark mode */
+  --neutral-50: hsl(0, 0%, 4%);
+  --neutral-100: hsl(0, 0%, 8%);
+  --neutral-200: hsl(0, 0%, 12%);
+  --neutral-300: hsl(0, 0%, 20%);
+  --neutral-400: hsl(0, 0%, 40%);
+  --neutral-500: hsl(0, 0%, 55%);
+  --neutral-600: hsl(0, 0%, 65%);
+  --neutral-700: hsl(0, 0%, 75%);
+  --neutral-800: hsl(0, 0%, 85%);
+  --neutral-900: hsl(0, 0%, 95%);
+  --neutral-950: hsl(0, 0%, 98%);
+
+  /* Background colors - dark mode */
+  --background-secondary: hsl(38, 15%, 12%);
+  --background-muted: hsl(38, 15%, 15%);
+  --background-card: hsl(38, 15%, 12%);
+  --background-header: hsl(38, 20%, 15%);
+  --background-footer: hsl(38, 20%, 15%);
+
+  /* Text colors - dark mode */
+  --text: hsl(0, 0%, 98%);
+  --text-secondary: hsl(0, 0%, 74%);
+  --text-muted: hsl(0, 0%, 62%);
+  --text-inverse: hsl(0, 0%, 4%);
+
+  /* Border colors - dark mode */
+  --border-light: hsl(0, 0%, 15%);
+  --border-dark: hsl(0, 0%, 30%);
 }
 
 @theme inline {
@@ -128,6 +256,60 @@
   --color-success: var(--success);
   --color-warning: var(--warning);
   --color-error: var(--error);
+
+  /* Brand colors */
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-light: var(--brand-primary-light);
+  --color-brand-primary-dark: var(--brand-primary-dark);
+  --color-brand-primary-foreground: var(--brand-primary-foreground);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-secondary-light: var(--brand-secondary-light);
+  --color-brand-secondary-dark: var(--brand-secondary-dark);
+  --color-brand-secondary-foreground: var(--brand-secondary-foreground);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-light: var(--brand-accent-light);
+  --color-brand-accent-dark: var(--brand-accent-dark);
+  --color-brand-accent-foreground: var(--brand-accent-foreground);
+
+  /* Semantic colors */
+  --color-semantic-success: var(--semantic-success);
+  --color-semantic-success-light: var(--semantic-success-light);
+  --color-semantic-success-foreground: var(--semantic-success-foreground);
+  --color-semantic-warning: var(--semantic-warning);
+  --color-semantic-warning-light: var(--semantic-warning-light);
+  --color-semantic-warning-foreground: var(--semantic-warning-foreground);
+  --color-semantic-error: var(--semantic-error);
+  --color-semantic-error-light: var(--semantic-error-light);
+  --color-semantic-error-foreground: var(--semantic-error-foreground);
+  --color-semantic-info: var(--semantic-info);
+  --color-semantic-info-light: var(--semantic-info-light);
+  --color-semantic-info-foreground: var(--semantic-info-foreground);
+
+  /* Neutral colors */
+  --color-neutral-50: var(--neutral-50);
+  --color-neutral-100: var(--neutral-100);
+  --color-neutral-200: var(--neutral-200);
+  --color-neutral-300: var(--neutral-300);
+  --color-neutral-400: var(--neutral-400);
+  --color-neutral-500: var(--neutral-500);
+  --color-neutral-600: var(--neutral-600);
+  --color-neutral-700: var(--neutral-700);
+  --color-neutral-800: var(--neutral-800);
+  --color-neutral-900: var(--neutral-900);
+  --color-neutral-950: var(--neutral-950);
+
+  /* Text colors */
+  --color-text: var(--text);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-text-inverse: var(--text-inverse);
+
+  /* Background colors */
+  --color-background-card: var(--background-card);
+  --color-background-muted: var(--background-muted);
+  --color-background-secondary: var(--background-secondary);
+  --color-background-header: var(--background-header);
+  --color-background-footer: var(--background-footer);
 }
 
 @layer base {
@@ -146,8 +328,11 @@
   * {
     @apply border-border;
   }
+  html {
+    @apply bg-background;
+  }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground min-h-screen;
   }
 }
 

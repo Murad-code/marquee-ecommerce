@@ -49,41 +49,112 @@ export default {
       },
       colors: {
         accent: {
-          DEFAULT: 'hsl(var(--accent))',
-          foreground: 'hsl(var(--accent-foreground))',
+          DEFAULT: 'var(--accent)',
+          foreground: 'var(--accent-foreground)',
         },
-        background: 'hsl(var(--background))',
-        border: 'hsl(var(--border))',
+        background: 'var(--background)',
+        border: 'var(--border)',
         card: {
-          DEFAULT: 'hsl(var(--card))',
-          foreground: 'hsl(var(--card-foreground))',
+          DEFAULT: 'var(--card)',
+          foreground: 'var(--card-foreground)',
         },
         destructive: {
-          DEFAULT: 'hsl(var(--destructive))',
-          foreground: 'hsl(var(--destructive-foreground))',
+          DEFAULT: 'var(--destructive)',
+          foreground: 'var(--destructive-foreground)',
         },
-        foreground: 'hsl(var(--foreground))',
-        input: 'hsl(var(--input))',
+        foreground: 'var(--foreground)',
+        input: 'var(--input)',
         muted: {
-          DEFAULT: 'hsl(var(--muted))',
-          foreground: 'hsl(var(--muted-foreground))',
+          DEFAULT: 'var(--muted)',
+          foreground: 'var(--muted-foreground)',
         },
         popover: {
-          DEFAULT: 'hsl(var(--popover))',
-          foreground: 'hsl(var(--popover-foreground))',
+          DEFAULT: 'var(--popover)',
+          foreground: 'var(--popover-foreground)',
         },
         primary: {
-          DEFAULT: 'hsl(var(--primary))',
-          foreground: 'hsl(var(--primary-foreground))',
+          DEFAULT: 'var(--primary)',
+          foreground: 'var(--primary-foreground)',
         },
-        ring: 'hsl(var(--ring))',
+        ring: 'var(--ring)',
         secondary: {
-          DEFAULT: 'hsl(var(--secondary))',
-          foreground: 'hsl(var(--secondary-foreground))',
+          DEFAULT: 'var(--secondary)',
+          foreground: 'var(--secondary-foreground)',
         },
-        success: 'hsl(var(--success))',
-        error: 'hsl(var(--error))',
-        warning: 'hsl(var(--warning))',
+        success: 'var(--success)',
+        error: 'var(--error)',
+        warning: 'var(--warning)',
+        // Brand colors - centralized theme
+        brand: {
+          primary: {
+            DEFAULT: 'var(--brand-primary)',
+            light: 'var(--brand-primary-light)',
+            dark: 'var(--brand-primary-dark)',
+            foreground: 'var(--brand-primary-foreground)',
+          },
+          secondary: {
+            DEFAULT: 'var(--brand-secondary)',
+            light: 'var(--brand-secondary-light)',
+            dark: 'var(--brand-secondary-dark)',
+            foreground: 'var(--brand-secondary-foreground)',
+          },
+          accent: {
+            DEFAULT: 'var(--brand-accent)',
+            light: 'var(--brand-accent-light)',
+            dark: 'var(--brand-accent-dark)',
+            foreground: 'var(--brand-accent-foreground)',
+          },
+        },
+        // Semantic colors
+        semantic: {
+          success: {
+            DEFAULT: 'var(--semantic-success)',
+            light: 'var(--semantic-success-light)',
+            foreground: 'var(--semantic-success-foreground)',
+          },
+          warning: {
+            DEFAULT: 'var(--semantic-warning)',
+            light: 'var(--semantic-warning-light)',
+            foreground: 'var(--semantic-warning-foreground)',
+          },
+          error: {
+            DEFAULT: 'var(--semantic-error)',
+            light: 'var(--semantic-error-light)',
+            foreground: 'var(--semantic-error-foreground)',
+          },
+          info: {
+            DEFAULT: 'var(--semantic-info)',
+            light: 'var(--semantic-info-light)',
+            foreground: 'var(--semantic-info-foreground)',
+          },
+        },
+        // Neutral colors
+        neutral: {
+          50: 'var(--neutral-50)',
+          100: 'var(--neutral-100)',
+          200: 'var(--neutral-200)',
+          300: 'var(--neutral-300)',
+          400: 'var(--neutral-400)',
+          500: 'var(--neutral-500)',
+          600: 'var(--neutral-600)',
+          700: 'var(--neutral-700)',
+          800: 'var(--neutral-800)',
+          900: 'var(--neutral-900)',
+          950: 'var(--neutral-950)',
+        },
+        // Text colors
+        text: {
+          DEFAULT: 'var(--text)',
+          secondary: 'var(--text-secondary)',
+          muted: 'var(--text-muted)',
+          inverse: 'var(--text-inverse)',
+        },
+        // Background colors
+        'background-card': 'var(--background-card)',
+        'background-muted': 'var(--background-muted)',
+        'background-secondary': 'var(--background-secondary)',
+        'background-header': 'var(--background-header)',
+        'background-footer': 'var(--background-footer)',
       },
       typography: ({ theme }) => ({
         DEFAULT: {
